@@ -1,0 +1,13 @@
+:root {
+    --primary-color: #ff6347; /* Tomato */
+    --secondary-color: #ffffff; /* White */
+    --accent-color: #333333; /* Dark Gray */
+    --font-family: 'Helvetica Neue', Arial, sans-serif;
+    --font-size-base: 16px;
+    --font-size-large: 24px;
+    --font-size-small: 14px;
+    --line-height: 1.5;
+    --border-radius: 8px;
+    --box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+}
